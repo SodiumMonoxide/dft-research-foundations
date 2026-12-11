@@ -1,0 +1,57 @@
+# A stable product and a slow transformation
+
+A new crystal structure is predicted to become stable at twelve gigapascals. Your collaborator puts the original phase into a pressure cell, goes through twelve gigapascals, and observes no new diffraction peaks for an hour. Is the prediction wrong? Start with what was predicted. The free energy difference tells you which candidate is favored at equilibrium. It gives no clock. A measurement observes a transformation on a particular pressure path, at a particular temperature, with a finite population of sites where the transformation can begin. We need a way to separate these statements.
+
+Think of a landscape whose coordinates are the atomic positions and, when appropriate, the lattice vectors. A minimum represents a metastable arrangement. The energy difference between two minima tells you the final energetic preference. To move continuously from one to the other, the system generally passes through higher energy configurations. The lowest relevant pass on the landscape approximates a transition state. The activation barrier measures the height of that pass above the starting minimum. Two samples can have the same endpoint difference and very different barriers. Even within a single sample there can be several pathways with different controlling events.
+
+For a single rare thermally activated event, a useful rate estimate is an attempt frequency multiplied by an exponential suppression. The exponent is minus the activation free energy divided by thermal energy. In a simpler energy barrier model, entropy and dynamical factors are folded into a prefactor. Be explicit about which convention you choose. At room temperature thermal energy is about twenty six millielectronvolts. Multiplying this by the natural logarithm of ten gives about sixty millielectronvolts. This is the memorable rule for rate ratios at room temperature: an extra sixty millielectronvolts of barrier costs about one decade in rate, if the prefactors are comparable. At a different temperature, rescale the decade energy in proportion to temperature.
+
+Imagine a molecule hopping between two adjacent sites on a surface. On the original surface the calculated barrier is four tenths of an electronvolt. A substitution changes the barrier to five tenths while leaving the endpoints nearly unchanged. At room temperature the exponent increases by about four. The rate falls by roughly a factor of fifty. If the substitution also softens the initial vibrational modes or creates an alternative hopping route, the measured diffusivity could respond differently. A diffusion coefficient combines individual jump rates, jump lengths, occupation probabilities and correlations. Begin with the rate you actually calculated and build up to the measurement.
+
+How can density functional theory help locate a saddle? A nudged elastic band calculation begins with a series of intermediate structures, called images, connecting relaxed endpoints. Springs help distribute images along the route. Forces transverse to the path relax it toward a low energy route. A climbing image can refine the neighborhood of the maximum. These operations use total energies and forces for distinct configurations. A guessed straight interpolation may put atoms almost on top of each other, miss an exchange of equivalent atoms, or enforce a geometry that the physical route avoids. Visualize interatomic distances and compare at least two plausible path initializations for a consequential barrier.
+
+A valid transition state for an elementary event should connect the intended minima. Starting with a small displacement along the unstable mode in opposite directions and relaxing toward each endpoint provides one check. A saddle with several distinct unstable directions can indicate that further optimization is needed, or that the chosen mechanism decomposes into separate steps. The largest energy among a few widely separated images can also underestimate a narrow barrier. Place additional images near a sharp bend, monitor forces along the converged path and report the supercell, constraints and energy reference. An impressive row of converged electronic energies alone does not establish a converged saddle.
+
+Return to a bulk structural transformation. A small periodic cell may transform coherently, with every repeat unit changing at once. Such a path can be informative about a local rearrangement or about a homogeneous instability. A bulk sample often changes by forming a small nucleus of the new phase, after which an interface moves. Creating the interface costs free energy, while converting volume into the stable phase gains free energy. The competition generates a critical nucleus and a barrier that depends on pressure, defects, surfaces and strain. Multiplying a per atom barrier from a homogeneous periodic path by the number of atoms in a macroscopic sample would make a nonsensical rate prediction.
+
+A simple droplet picture helps identify useful inputs. Assume a spherical nucleus in an isotropic material and ignore elastic mismatch. Surface cost grows as the square of radius, while bulk gain grows as the cube. Their competition yields a critical radius equal to twice the interface energy divided by the magnitude of the free energy driving force per volume. If the interface energy is approximately a tenth of a joule per square meter and the driving force is a hundred million joules per cubic meter, the critical radius is about two nanometers. Halving that driving force doubles the radius. Faceted interfaces, anisotropy and strain can matter enormously, but the simple estimate already tells you why a two atom cell cannot contain this nucleus.
+
+Keep equilibrium, kinetics and sample preparation in separate columns of the experimental comparison. Temperature and a pressure hold time give a sense of what can occur during observation. Defect concentration changes the number of available nucleation sites. Pressure gradients can make one part of a sample transform earlier than another. If a slow conversion is your explanation, ask which variation would produce a distinctive signature. A shift of the apparent onset with dwell time or loading rate is testable evidence of kinetic involvement, though it does not identify which microscopic barrier controls the process.
+
+Timing an elementary hop.
+
+A single site has a barrier of zero point six zero electronvolts and an attempt frequency of one trillion per second. Estimate the waiting time at three hundred kelvin. A second model lowers the barrier by zero point one two electronvolts. Estimate the rate ratio.
+
+Divide the barrier by thermal energy, about zero point zero two six electronvolts. The exponent is approximately twenty three. In decades that is about ten, since one decade costs about zero point zero six electronvolts at this temperature. The Boltzmann factor is therefore of order ten to the minus ten.
+
+Multiplying by one trillion per second gives about one hundred per second. The mean waiting time for a Poisson event at a single available site is the reciprocal, about a hundredth of a second. An estimate based on a more precise thermal energy differs modestly from this round number.
+
+A reduction by zero point one two electronvolts gives approximately two decades of speedup, so expect roughly a hundred times the rate at equal prefactor. This is a per site comparison. Time to transform a sample also depends on how many such sites exist and what happens after the first hop.
+
+If uncertainty in the barrier is sixty millielectronvolts, it corresponds to about one decade of rate uncertainty at this temperature. Quote such a range alongside a predicted waiting time. It conveys more useful information than several decimal places in the exponential.
+
+Reading a pair of energy paths.
+
+Relative to the starting structure, a provisional path has image energies of zero, zero point two, zero point four, zero point one and negative zero point one electronvolts. A different initial path gives zero, zero point three, zero point three two, zero point one and negative zero point one. How would you compare forward and reverse barriers?
+
+Use the common starting energy as the forward reference. The two sampled maxima imply provisional forward barriers of zero point four and zero point three two electronvolts. Relative to the lower final state, the corresponding reverse barriers are zero point five and zero point four two electronvolts.
+
+If both paths connect the same minima and the second maximum survives refinement, the second path is lower by eighty millielectronvolts. At room temperature that amounts to a rate advantage of roughly twenty at the same attempt frequency. Lowering the product energy equally on both paths would not create this difference in forward barriers.
+
+Check each candidate saddle and refine the images around its maximum. Track the moving atoms, their endpoint mapping and the direction of the unstable vibration. A string that crosses a high dimensional ridge between two images may report a spurious cheap route.
+
+As an arithmetic cross check, the reverse barrier minus the forward barrier equals one tenth of an electronvolt for either path. That equals the magnitude of the product's stabilization. If the distinction fails, the two barriers may have been referenced to inconsistent structures.
+
+Designing a kinetic test of a delayed phase change.
+
+A stable high pressure phase appears several gigapascals later on compression than it disappears on decompression. You have one week of calculation time and access to two additional pressure measurements. Set a priority for each.
+
+Determine whether both candidate phases remain local minima in the hysteresis interval. Same pressure relaxations, phonon checks along relevant modes, and structural identification of the endpoints establish whether a barrier is plausible. If a candidate has a clear local instability, the immediate mechanism question changes.
+
+Use a physically motivated path calculation with consistent pressure and strain conditions to estimate how a representative local barrier varies across the interval. If the transformation requires a change of cell shape, a path in a fixed incompatible cell adds artificial mechanical work. State whether the barrier refers to an elementary event or a coherent periodic path.
+
+Request a pressure hold experiment at one temperature and an onset comparison at two loading rates or with a different density of nucleation sites. A measurable dependence on holding time or loading protocol supports a kinetic contribution. A null result gives a bound set by instrument sensitivity and observation time.
+
+Resist fitting an absolute bulk time with an arbitrary prefactor. Identify which independent input would advance that prediction, such as an interface free energy, a defect controlled nucleation density, or a measured single step attempt rate. Your week of computation should narrow that choice.
+
+When reporting a barrier, finish the sentence by naming its initial state, final state, constraints and unit of normalization. When reporting a phase boundary, name the thermodynamic conditions. When reporting a predicted time, name the event being timed. Keeping those three sentences distinct prevents an equilibrium result from being presented as a prediction of a switching experiment and tells an experimental colleague exactly where your calculation can be tested.

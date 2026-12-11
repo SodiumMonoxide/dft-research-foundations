@@ -1,0 +1,61 @@
+#EXTM3U
+#EXTINF:918,01 - Comparing Enthalpies from Density Functional Calculations
+lessons/01/lecture.mp3
+#EXTINF:926,02 - Reference States, Formula Units, and Atom Counts
+lessons/02/lecture.mp3
+#EXTINF:919,03 - Magnetic Order and Cell Choice in Density Functional Calculations
+lessons/03/lecture.mp3
+#EXTINF:935,04 - Designing Accuracy Backward from the Scientific Claim
+lessons/04/lecture.mp3
+#EXTINF:930,05 - Choosing an Exchange-Correlation Approximation and a Benchmark That Tests Your Claim
+lessons/05/lecture.mp3
+#EXTINF:914,06 - Pressure as a Prediction You Can Lose
+lessons/06/lecture.mp3
+#EXTINF:917,07 - A Defensible First Pilot: Which Calculations Earn the Next Allocation
+lessons/07/lecture.mp3
+#EXTINF:929,08 - Choosing a Pseudopotential and Plane-Wave Cutoff for Phase Energies and Pressures
+lessons/08/lecture.mp3
+#EXTINF:923,09 - Designing Comparable k-Point Sampling for Candidate Cells
+lessons/09/lecture.mp3
+#EXTINF:933,10 - Metallic occupations and the meaning of smearing
+lessons/10/lecture.mp3
+#EXTINF:912,11 - When an electronic calculation has finished and a structure has not
+lessons/11/lecture.mp3
+#EXTINF:917,12 - Several converged structures from the same starting material
+lessons/12/lecture.mp3
+#EXTINF:901,13 - Extracting pressure from a volume scan
+lessons/13/lecture.mp3
+#EXTINF:917,14 - Reviewing numerical evidence before trusting a phase ranking
+lessons/14/lecture.mp3
+#EXTINF:911,15 - Finding a phase boundary at matched external pressure
+lessons/15/lecture.mp3
+#EXTINF:925,16 - What the bulk modulus measures
+lessons/16/lecture.mp3
+#EXTINF:894,17 - Reading a band plot and a density of states together
+lessons/17/lecture.mp3
+#EXTINF:916,18 - From projected states to a testable bonding argument
+lessons/18/lecture.mp3
+#EXTINF:907,19 - Local magnetic moments and the cell magnetization
+lessons/19/lecture.mp3
+#EXTINF:935,20 - Testing crystal stability with the right phonon mode
+lessons/20/lecture.mp3
+#EXTINF:884,21 - What pays for a pressure-driven phase change?
+lessons/21/lecture.mp3
+#EXTINF:878,22 - What changes when the crystal warms up?
+lessons/22/lecture.mp3
+#EXTINF:876,23 - A stable product and a slow transformation
+lessons/23/lecture.mp3
+#EXTINF:883,24 - Choosing an experiment that can identify a crystal structure
+lessons/24/lecture.mp3
+#EXTINF:883,25 - Transferring a bulk comparison to adsorption
+lessons/25/lecture.mp3
+#EXTINF:882,26 - When two functionals disagree
+lessons/26/lecture.mp3
+#EXTINF:883,27 - Turning an energy uncertainty into a pressure interval
+lessons/27/lecture.mp3
+#EXTINF:878,28 - How to spend the next allocation of computing time
+lessons/28/lecture.mp3
+#EXTINF:882,29 - Writing a one-page DFT research proposal
+lessons/29/lecture.mp3
+#EXTINF:889,30 - Defending the result and naming the test that could overturn it
+lessons/30/lecture.mp3

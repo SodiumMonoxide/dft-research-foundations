@@ -8,6 +8,8 @@
 
 **听课时的单位速查**　英文 *millielectronvolt* 是毫电子伏，1 meV = 0.001 eV。听到 “five millielectronvolts per atom”，可在纸上写成 5 meV/原子，即 0.005 eV/原子。计算压力对相对焓的贡献时，1 GPa × 1 Å³ ≈ 6.24 meV。
 
+**第一次上机**　第 7–8 天可以跟做硅晶体的自洽计算。用同一个双原子胞改变三次平面波截止能，再把晶胞总能的变化换算成每原子毫电子伏，与实跑结果核对。[Quantum ESPRESSO 硅算例](PROJECT-BRIEF.md#first-calculation-in-quantum-espresso)
+
 | 天 | 研究主题 | 今天要能做出的判断 |
 |---:|---|---|
 | 01 | [压力下的稳定性](lessons/01/lecture.md) | 明确固定成分、温度、压力及候选结构，写出可检验的稳定性结论。 |

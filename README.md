@@ -6,6 +6,8 @@ A 30-day course for someone with university physics and mathematics who is prepa
 
 **中文入口**　[30 天课程导航](COURSE.zh-CN.md) · [教材书目与逐课章节](READINGS.md) · [结课研究方案工作表](PROJECT-BRIEF.md)
 
+[Run your first calculation](PROJECT-BRIEF.md#first-calculation-in-quantum-espresso) accompanies days 7–8. It includes a silicon input for Quantum ESPRESSO, three measured results and the steps to convert changes in cell energy to meV per atom.
+
 Each day includes a full English lecture, a spoken-word transcript, three original problems and a separate answer key. Work through the estimate, data interpretation and project-design decision on paper before opening the solutions. Allow around 90 minutes for listening, reading, practice and work on your own material. The 30 MP3s total **7 h 33 min 16 s**. Lessons range from **14:36 to 15:35**.
 
 [Download the full course ZIP](https://github.com/SodiumMonoxide/dft-research-foundations/archive/refs/heads/main.zip). Unzip it and open `course.m3u8` in a playlist-capable audio player for offline listening. The transcripts, questions, worked solutions and reading guide can be opened directly from the extracted folders.
